@@ -1,0 +1,40 @@
+{
+  "config": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "gpu": "Tesla T4",
+    "GiB": 14.56317138671875,
+    "dtype": "torch.float16",
+    "seed": 42,
+    "lr": 0.0002,
+    "epochs": 2,
+    "batch": 4,
+    "accum": 4,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "v_proj"
+    ],
+    "inference_batch": 12,
+    "max_new_tokens": 192,
+    "torch": "2.14.1+cu130"
+  },
+  "n": 1024,
+  "history": [
+    {
+      "epoch": 1,
+      "train": 0.20025659666133705,
+      "validation": 0.17008621823294007
+    },
+    {
+      "epoch": 2,
+      "train": 0.14637842399365328,
+      "validation": 0.1588424191633324
+    }
+  ],
+  "best_epoch": 2,
+  "seconds": 123.31261533499992,
+  "peak_GiB": 7.608610153198242
+}

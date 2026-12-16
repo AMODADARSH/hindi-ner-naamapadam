@@ -51,6 +51,7 @@ def report(names):
     table=['| Run | Type | Precision | Recall | F1 | 95% CI for F1 |',
            '|---|---|---:|---:|---:|---:|']
     notes=[]
+    small=None
     for name in names:
         raw=read(name+'.raw.jsonl')
         a,bad,errors,preds=evaluate(rows,raw)
@@ -68,7 +69,13 @@ def report(names):
             verdict='clear gain' if l>0 else 'clear decline' if h<0 else 'difference inconclusive'
             notes.append(f'Paired micro F1 change against {names[0]} was {point[-1,-1]-ref:+.4f} '
                          f'(95% interval {l:+.4f} to {h:+.4f}, {verdict}).')
+        if name=='small':
+            small=(boot[:,-1].copy(),point[-1,-1])
         if name=='main':
+            if small is not None:
+                l,h=np.percentile(boot[:,-1]-small[0],[2.5,97.5])
+                notes.append(f'Main minus small micro F1 was {point[-1,-1]-small[1]:+.4f} '
+                             f'(paired 95% interval {l:+.4f} to {h:+.4f}).')
             save('predictions.jsonl',preds)
             save('mistakes.jsonl',errors)
             rng=np.random.default_rng(42)
