@@ -1,0 +1,74 @@
+{
+  "test": {
+    "rows": 867,
+    "unique": 864,
+    "extra_copies": 3,
+    "rules": {},
+    "issues": {
+      "BIO anomalies": 7
+    },
+    "selected": 867,
+    "sampled_out": 0,
+    "empty": 124,
+    "entities": {
+      "ORG": 525,
+      "PER": 790,
+      "LOC": 614
+    }
+  },
+  "val": {
+    "rows": 13460,
+    "unique": 13455,
+    "extra_copies": 5,
+    "rules": {
+      "test overlap": 357,
+      "eligible": 13042,
+      "orphan I": 56,
+      "repeat": 5
+    },
+    "issues": {
+      "BIO anomalies": 56
+    },
+    "selected": 256,
+    "sampled_out": 12786,
+    "empty": 29,
+    "entities": {
+      "LOC": 198,
+      "ORG": 154,
+      "PER": 227
+    }
+  },
+  "train": {
+    "rows": 985787,
+    "unique": 961745,
+    "extra_copies": 24042,
+    "rules": {
+      "eligible": 887392,
+      "case marker at edge": 12308,
+      "outside 3–48 words": 51440,
+      "span over 8 words": 6023,
+      "orphan I": 3721,
+      "no letter in span": 259,
+      "validation overlap": 722,
+      "repeat": 23901,
+      "test overlap": 21
+    },
+    "issues": {
+      "BIO anomalies": 3825
+    },
+    "selected": 4096,
+    "sampled_out": 883296,
+    "empty": 447,
+    "entities": {
+      "ORG": 2429,
+      "PER": 3014,
+      "LOC": 2785
+    }
+  },
+  "shared_unique": {
+    "test-val": 357,
+    "test-train": 17,
+    "val-train": 602
+  },
+  "all_three": 17
+}
