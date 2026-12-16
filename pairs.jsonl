@@ -1,0 +1,357 @@
+{"id":0,"validation_id":0,"projected":{"entities":[{"text":"गुजरात हाईकोर्ट","type":"ORG"},{"text":"कांग्रेस","type":"ORG"},{"text":"अहमद पटेल","type":"PER"},{"text":"सीडी","type":"ORG"}]},"rule":"eligible"}
+{"id":1,"validation_id":1,"projected":{"entities":[{"text":"शाहरुख खान","type":"PER"}]},"rule":"eligible"}
+{"id":2,"validation_id":2,"projected":{"entities":[{"text":"परिणीति","type":"PER"}]},"rule":"eligible"}
+{"id":3,"validation_id":3,"projected":{"entities":[{"text":"इंडियन फॉरेस्ट सर्विस","type":"ORG"},{"text":"सुशांत नंदा","type":"PER"}]},"rule":"eligible"}
+{"id":4,"validation_id":4,"projected":{"entities":[]},"rule":"eligible"}
+{"id":8,"validation_id":6,"projected":{"entities":[{"text":"यूजीओवी","type":"ORG"},{"text":"टिकटॉक","type":"ORG"}]},"rule":"outside 3–48 words"}
+{"id":9,"validation_id":7,"projected":{"entities":[{"text":"स्वधर्म","type":"PER"}]},"rule":"eligible"}
+{"id":10,"validation_id":8,"projected":{"entities":[{"text":"पुड्डुचेरी","type":"LOC"},{"text":"तमिलनाडु","type":"LOC"},{"text":"गुजरात","type":"LOC"},{"text":"आंध्र प्रदेश","type":"LOC"},{"text":"पुड्डुचेरी","type":"LOC"},{"text":"श्रीकाकुलम","type":"LOC"},{"text":"चंडीगढ़","type":"LOC"},{"text":"हिसार","type":"LOC"},{"text":"कराईकल","type":"LOC"},{"text":"लातूर","type":"LOC"},{"text":"नेल्लोर","type":"LOC"},{"text":"दक्षिण गोवा","type":"LOC"},{"text":"वड़ोदरा","type":"LOC"},{"text":"राष्ट्रीय स्वच्छ विद्यालय","type":"ORG"}]},"rule":"outside 3–48 words"}
+{"id":11,"validation_id":9,"projected":{"entities":[{"text":"वीरभद्र सिंह","type":"PER"}]},"rule":"eligible"}
+{"id":12,"validation_id":10,"projected":{"entities":[{"text":"भारत","type":"LOC"},{"text":"प्रणब मुखर्जी","type":"PER"},{"text":"महामहिम किंग मोहम्मदVI के राज्याभिषेक की वर्षगांठ ( 30जुलाई , 2016 ) की पूर्व संध्या पर मोरक्को","type":"LOC"}]},"rule":"span over 8 words"}
+{"id":13,"validation_id":11,"projected":{"entities":[]},"rule":"eligible"}
+{"id":14,"validation_id":12,"projected":{"entities":[{"text":"सुल्ताना","type":"PER"},{"text":"पंजाब सरकार","type":"ORG"},{"text":"केंद्रीय पर्यावरण मंत्री एवं वन मंत्रालय","type":"ORG"}]},"rule":"eligible"}
+{"id":15,"validation_id":13,"projected":{"entities":[{"text":"शिकांगों","type":"LOC"},{"text":"बोरोडिन","type":"PER"},{"text":"वाशिंगटन","type":"LOC"},{"text":"रूसी व्यापार संघ","type":"ORG"}]},"rule":"eligible"}
+{"id":16,"validation_id":14,"projected":{"entities":[{"text":"श्री प्रकाश जावड़ेकर","type":"PER"}]},"rule":"eligible"}
+{"id":17,"validation_id":15,"projected":{"entities":[{"text":"बचन सिंह","type":"PER"},{"text":"पंजाब राज्य","type":"ORG"},{"text":"एससीसी","type":"ORG"}]},"rule":"eligible"}
+{"id":18,"validation_id":16,"projected":{"entities":[{"text":"हाफिज सईद","type":"PER"},{"text":"कोट लखपत","type":"LOC"}]},"rule":"eligible"}
+{"id":19,"validation_id":17,"projected":{"entities":[{"text":"कुमारस्वामी","type":"PER"},{"text":"अखिल भारतीय कांग्रेस","type":"ORG"},{"text":"कांग्रेस","type":"ORG"},{"text":"कांग्रेस","type":"ORG"}]},"rule":"outside 3–48 words"}
+{"id":20,"validation_id":18,"projected":{"entities":[{"text":"एआईएफएफ","type":"ORG"},{"text":"दिल्ली","type":"LOC"},{"text":"पश्चिम बंगाल","type":"LOC"},{"text":"महाराष्ट्र","type":"LOC"},{"text":"कर्नाटक","type":"LOC"},{"text":"गोवा","type":"LOC"},{"text":"केरल","type":"LOC"}]},"rule":"eligible"}
+{"id":21,"validation_id":19,"projected":{"entities":[{"text":"सीबीआई","type":"ORG"}]},"rule":"eligible"}
+{"id":22,"validation_id":20,"projected":{"entities":[{"text":"एफसीआईएल","type":"ORG"},{"text":"सिंदरी","type":"ORG"},{"text":"तलचर","type":"LOC"},{"text":"रामागुण्डम","type":"LOC"},{"text":"पीएसयू","type":"ORG"}]},"rule":"eligible"}
+{"id":23,"validation_id":21,"projected":{"entities":[{"text":"Siwani","type":"LOC"},{"text":"हरियाणा","type":"LOC"},{"text":"भिवानी","type":"LOC"}]},"rule":"eligible"}
+{"id":24,"validation_id":22,"projected":{"entities":[{"text":"सुप्रीम कोर्ट","type":"ORG"}]},"rule":"eligible"}
+{"id":26,"validation_id":24,"projected":{"entities":[{"text":"ग्राम सभा","type":"ORG"},{"text":"पंचायत","type":"LOC"}]},"rule":"eligible"}
+{"id":27,"validation_id":25,"projected":{"entities":[{"text":"केरल","type":"LOC"}]},"rule":"eligible"}
+{"id":28,"validation_id":26,"projected":{"entities":[]},"rule":"eligible"}
+{"id":29,"validation_id":27,"projected":{"entities":[{"text":"रविशंकर प्रसाद","type":"PER"},{"text":"राष्ट्रीय ब्रॉडबैंड मिशन","type":"ORG"}]},"rule":"eligible"}
+{"id":30,"validation_id":28,"projected":{"entities":[{"text":"किम","type":"PER"}]},"rule":"eligible"}
+{"id":31,"validation_id":29,"projected":{"entities":[{"text":"कोलकाता","type":"LOC"},{"text":"सुभाषबाबू","type":"PER"}]},"rule":"eligible"}
+{"id":32,"validation_id":30,"projected":{"entities":[{"text":"भारत","type":"LOC"}]},"rule":"eligible"}
+{"id":33,"validation_id":31,"projected":{"entities":[{"text":"सीएसएल","type":"ORG"},{"text":"यूएससी","type":"ORG"},{"text":"समुद्र कार्गो","type":"ORG"}]},"rule":"eligible"}
+{"id":34,"validation_id":32,"projected":{"entities":[{"text":"अनु मलिक","type":"PER"}]},"rule":"eligible"}
+{"id":35,"validation_id":33,"projected":{"entities":[{"text":"हैदराबाद","type":"LOC"},{"text":"अंतरराष्ट्रीय हवाई अड्डे","type":"LOC"}]},"rule":"eligible"}
+{"id":36,"validation_id":34,"projected":{"entities":[{"text":"भारत","type":"LOC"}]},"rule":"eligible"}
+{"id":39,"validation_id":36,"projected":{"entities":[{"text":"भारतीय सेना","type":"ORG"}]},"rule":"eligible"}
+{"id":40,"validation_id":37,"projected":{"entities":[{"text":"सौर जल - पम्प","type":"ORG"}]},"rule":"eligible"}
+{"id":41,"validation_id":38,"projected":{"entities":[{"text":"भारतीय रक्षा कंपनियों - अशोक लीलैंड","type":"ORG"},{"text":"बीईएमएल","type":"ORG"},{"text":"भारत इलेक्ट्रोनिक्स लिमिटेड","type":"ORG"},{"text":"हिन्दुस्तान एयरोनोटिक्स लिमिटेड","type":"ORG"},{"text":"एल एंड टी डिफेंस","type":"ORG"},{"text":"महिन्द्रा डिफेंस सिस्टम लिमिटेड","type":"ORG"},{"text":"एमकेयू लिमिटेड","type":"ORG"},{"text":"ओएफबी","type":"ORG"},{"text":"एसएसएस स्प्रिंग्स","type":"ORG"},{"text":"टॉक प्रो रेडियोज़","type":"ORG"},{"text":"टाटा एडवांस सिस्टम लिमिटेड","type":"ORG"},{"text":"यमन टेक्नोलॉजिज़ प्राइवेट लिमिटेड","type":"ORG"},{"text":"भारत","type":"LOC"}]},"rule":"outside 3–48 words"}
+{"id":42,"validation_id":39,"projected":{"entities":[]},"rule":"eligible"}
+{"id":43,"validation_id":40,"projected":{"entities":[{"text":"भारत","type":"LOC"}]},"rule":"eligible"}
+{"id":44,"validation_id":41,"projected":{"entities":[{"text":"भारत","type":"LOC"},{"text":"एम . वेंकैया नायडू","type":"PER"}]},"rule":"eligible"}
+{"id":45,"validation_id":42,"projected":{"entities":[{"text":"बॉक्स","type":"ORG"}]},"rule":"eligible"}
+{"id":46,"validation_id":43,"projected":{"entities":[{"text":"करण पटेल","type":"PER"},{"text":"दिव्यंका त्रिपाठी","type":"PER"}]},"rule":"eligible"}
+{"id":47,"validation_id":44,"projected":{"entities":[{"text":"मोदी","type":"PER"},{"text":"जम्मू","type":"LOC"},{"text":"एम्स","type":"ORG"},{"text":"आईआईएम","type":"ORG"},{"text":"आईआईटी","type":"ORG"},{"text":"जम्मू","type":"LOC"},{"text":"अखनूर","type":"LOC"},{"text":"शाहपुरकंडी","type":"LOC"},{"text":"सुंदरबनी","type":"LOC"},{"text":"आईआईएमसी","type":"ORG"}]},"rule":"eligible"}
+{"id":48,"validation_id":45,"projected":{"entities":[{"text":"मालगो","type":"LOC"},{"text":"सुगी देवी","type":"PER"},{"text":"सोनी कुमारी","type":"PER"},{"text":"दिल्ली","type":"LOC"}]},"rule":"eligible"}
+{"id":49,"validation_id":46,"projected":{"entities":[{"text":"कुमार धर्मसेना","type":"PER"}]},"rule":"eligible"}
+{"id":50,"validation_id":47,"projected":{"entities":[{"text":"ब्रह्मा","type":"PER"},{"text":"कुरुक्षेत्र","type":"LOC"}]},"rule":"eligible"}
+{"id":51,"validation_id":48,"projected":{"entities":[{"text":"सिबिल","type":"ORG"}]},"rule":"eligible"}
+{"id":52,"validation_id":49,"projected":{"entities":[{"text":"जम्मू","type":"LOC"},{"text":"कश्मीर","type":"LOC"}]},"rule":"eligible"}
+{"id":53,"validation_id":50,"projected":{"entities":[{"text":"उत्तर प्रदेश","type":"LOC"},{"text":"प्रियंका वाड्रा गांधी","type":"PER"}]},"rule":"eligible"}
+{"id":54,"validation_id":51,"projected":{"entities":[]},"rule":"eligible"}
+{"id":55,"validation_id":52,"projected":{"entities":[{"text":"लोकसभा","type":"ORG"}]},"rule":"eligible"}
+{"id":57,"validation_id":54,"projected":{"entities":[{"text":"अयान मुखर्जी","type":"PER"}]},"rule":"eligible"}
+{"id":58,"validation_id":55,"projected":{"entities":[]},"rule":"eligible"}
+{"id":59,"validation_id":56,"projected":{"entities":[{"text":"बीएसपी","type":"ORG"}]},"rule":"eligible"}
+{"id":60,"validation_id":57,"projected":{"entities":[{"text":"बंगाल","type":"LOC"}]},"rule":"eligible"}
+{"id":61,"validation_id":58,"projected":{"entities":[{"text":"मिण्टडू","type":"LOC"},{"text":"भारत","type":"LOC"}]},"rule":"eligible"}
+{"id":62,"validation_id":59,"projected":{"entities":[{"text":"भाजपा","type":"ORG"},{"text":"हंसराज हंस","type":"PER"}]},"rule":"eligible"}
+{"id":63,"validation_id":60,"projected":{"entities":[{"text":"मूरे","type":"PER"},{"text":"गडसडेन","type":"LOC"},{"text":"ईश्वर","type":"PER"}]},"rule":"eligible"}
+{"id":64,"validation_id":61,"projected":{"entities":[{"text":"रजनीकांत मिश्रा","type":"PER"},{"text":"एसएसबी","type":"ORG"},{"text":"भारत","type":"LOC"},{"text":"भूटान","type":"LOC"},{"text":"सिक्कम","type":"LOC"}]},"rule":"eligible"}
+{"id":65,"validation_id":62,"projected":{"entities":[{"text":"मोदी","type":"PER"},{"text":"नीतीश","type":"PER"}]},"rule":"eligible"}
+{"id":66,"validation_id":63,"projected":{"entities":[{"text":"बेंजामिन नेत्नयाहू","type":"PER"},{"text":"भारत","type":"LOC"}]},"rule":"eligible"}
+{"id":67,"validation_id":64,"projected":{"entities":[{"text":"प्रणब मुखर्जी","type":"PER"},{"text":"चंडीगढ","type":"LOC"},{"text":"उत्तर क्षेत्र के राज्यों और केन्द्र शासित प्रदेशों","type":"LOC"},{"text":"सार्वजनिक क्षेत्र के बैंकों और वित्तीय संस्थानों","type":"ORG"}]},"rule":"eligible"}
+{"id":68,"validation_id":65,"projected":{"entities":[{"text":"जल संसाधनों","type":"ORG"}]},"rule":"eligible"}
+{"id":69,"validation_id":66,"projected":{"entities":[{"text":"केंद्र सरकार","type":"ORG"},{"text":"केरल","type":"LOC"},{"text":"अंडमान द्वीपसमूह","type":"LOC"},{"text":"डोर्नियर सर्विलांस स्क्वाड्रन","type":"ORG"}]},"rule":"eligible"}
+{"id":70,"validation_id":67,"projected":{"entities":[{"text":"विजय सिंह","type":"PER"},{"text":"सतवन्त कौर","type":"PER"}]},"rule":"eligible"}
+{"id":71,"validation_id":68,"projected":{"entities":[{"text":"पूर्वी गोदावरी","type":"LOC"},{"text":"पुलिस अधीक्षक अदनान अस्मी","type":"PER"}]},"rule":"eligible"}
+{"id":74,"validation_id":70,"projected":{"entities":[{"text":"शोनाली बोस","type":"PER"},{"text":"नीलेश मनियार","type":"PER"}]},"rule":"eligible"}
+{"id":75,"validation_id":71,"projected":{"entities":[]},"rule":"eligible"}
+{"id":76,"validation_id":72,"projected":{"entities":[{"text":"डोनल्ड ट्रंप","type":"PER"},{"text":"जस्टिन ट्रूडो","type":"PER"}]},"rule":"eligible"}
+{"id":77,"validation_id":73,"projected":{"entities":[{"text":"प्रियंका गांधी","type":"PER"},{"text":"वरुण गांधी","type":"PER"}]},"rule":"eligible"}
+{"id":80,"validation_id":75,"projected":{"entities":[{"text":"एडीजी सुरक्षा","type":"ORG"},{"text":"गृह","type":"ORG"},{"text":"पुलिस","type":"ORG"},{"text":"सुनील कुमार","type":"PER"}]},"rule":"eligible"}
+{"id":81,"validation_id":76,"projected":{"entities":[{"text":"एटीएस","type":"ORG"},{"text":"ISIS","type":"ORG"}]},"rule":"eligible"}
+{"id":82,"validation_id":77,"projected":{"entities":[]},"rule":"eligible"}
+{"id":83,"validation_id":78,"projected":{"entities":[{"text":"राष्ट्रीय पोषण मिशन","type":"ORG"}]},"rule":"eligible"}
+{"id":84,"validation_id":79,"projected":{"entities":[{"text":"बगदाद","type":"LOC"}]},"rule":"eligible"}
+{"id":85,"validation_id":80,"projected":{"entities":[{"text":"एम वेंकैया नायडू","type":"PER"},{"text":"पंजाब","type":"LOC"},{"text":"अमरिंदर सिंह","type":"PER"},{"text":"गुरदासपुर","type":"LOC"},{"text":"करतारपुर","type":"LOC"}]},"rule":"eligible"}
+{"id":86,"validation_id":81,"projected":{"entities":[{"text":"कांग्रेस","type":"ORG"},{"text":"कल्कीपीठ के आचार्य प्रमोद कृष्णम को चुनाव","type":"LOC"}]},"rule":"eligible"}
+{"id":87,"validation_id":82,"projected":{"entities":[{"text":"शिव","type":"PER"}]},"rule":"eligible"}
+{"id":88,"validation_id":83,"projected":{"entities":[{"text":"टॉल्मी","type":"PER"},{"text":"टॉलेमी","type":"PER"}]},"rule":"eligible"}
+{"id":89,"validation_id":84,"projected":{"entities":[{"text":"रेल मंत्रालय ने","type":"ORG"},{"text":"उपक्रम","type":"ORG"},{"text":"रेलटेल कॉरपोरेशन ऑफ इंडिया लिमिटेड","type":"ORG"},{"text":"क्लाउड","type":"ORG"}]},"rule":"case marker at edge"}
+{"id":90,"validation_id":85,"projected":{"entities":[{"text":"मुंबई","type":"LOC"},{"text":"दिल्ली","type":"LOC"},{"text":"हैदराबाद","type":"LOC"},{"text":"चेन्नई","type":"LOC"},{"text":"बेंगलुरू","type":"LOC"},{"text":"अहमदाबाद","type":"LOC"}]},"rule":"eligible"}
+{"id":91,"validation_id":86,"projected":{"entities":[{"text":"फ्रेडरिक वूड जोन्स","type":"PER"}]},"rule":"eligible"}
+{"id":92,"validation_id":87,"projected":{"entities":[{"text":"ब्रिटिश पुस्ताकलय","type":"ORG"},{"text":"लंदन","type":"LOC"}]},"rule":"eligible"}
+{"id":93,"validation_id":88,"projected":{"entities":[{"text":"पंजाब","type":"LOC"},{"text":"आदमपुर","type":"LOC"}]},"rule":"eligible"}
+{"id":94,"validation_id":89,"projected":{"entities":[{"text":"मीडियाटेक का एमटी6739","type":"ORG"}]},"rule":"eligible"}
+{"id":95,"validation_id":90,"projected":{"entities":[{"text":"एंडर","type":"PER"}]},"rule":"eligible"}
+{"id":96,"validation_id":91,"projected":{"entities":[{"text":"शिव","type":"PER"},{"text":"भोज परमार","type":"PER"}]},"rule":"eligible"}
+{"id":97,"validation_id":92,"projected":{"entities":[]},"rule":"eligible"}
+{"id":98,"validation_id":93,"projected":{"entities":[{"text":"राष्ट्रीय परियोजनाओं","type":"ORG"},{"text":"भारत सरकार","type":"ORG"}]},"rule":"outside 3–48 words"}
+{"id":99,"validation_id":94,"projected":{"entities":[{"text":"एमएफपी","type":"ORG"},{"text":"एमएसपी","type":"ORG"}]},"rule":"eligible"}
+{"id":100,"validation_id":95,"projected":{"entities":[{"text":"अमित शाह","type":"PER"}]},"rule":"eligible"}
+{"id":101,"validation_id":96,"projected":{"entities":[{"text":"इलेक्ट्रॉ निक्सव निकेतन","type":"ORG"},{"text":"सीजीओ काम्प्लेक्स","type":"LOC"},{"text":"लोदी रोड","type":"LOC"}]},"rule":"eligible"}
+{"id":102,"validation_id":97,"projected":{"entities":[{"text":"केएसके महानदी पावर","type":"ORG"},{"text":"बीयर","type":"ORG"},{"text":"कृष्णापत्तनम पावर कॉरपोरेशन","type":"ORG"}]},"rule":"eligible"}
+{"id":103,"validation_id":98,"projected":{"entities":[]},"rule":"eligible"}
+{"id":104,"validation_id":99,"projected":{"entities":[{"text":"फेडरेशन","type":"ORG"},{"text":"इंडिगो","type":"ORG"},{"text":"जेट","type":"ORG"},{"text":"स्पाइसजेट","type":"ORG"},{"text":"गो एयर","type":"ORG"}]},"rule":"eligible"}
+{"id":105,"validation_id":100,"projected":{"entities":[{"text":"बीजेपी","type":"ORG"},{"text":"टीएमसी","type":"ORG"}]},"rule":"eligible"}
+{"id":106,"validation_id":101,"projected":{"entities":[{"text":"हार्दिक पांड्या","type":"PER"},{"text":"अक्षर पटेल","type":"PER"}]},"rule":"eligible"}
+{"id":107,"validation_id":102,"projected":{"entities":[{"text":"अमृतसर","type":"LOC"},{"text":"मोहन सिंह","type":"PER"}]},"rule":"eligible"}
+{"id":108,"validation_id":103,"projected":{"entities":[{"text":"मुम्बई","type":"LOC"}]},"rule":"eligible"}
+{"id":109,"validation_id":104,"projected":{"entities":[{"text":"स्टीफन विन्सेंट","type":"PER"},{"text":"मार्वल कॉमिक्स","type":"ORG"}]},"rule":"eligible"}
+{"id":110,"validation_id":105,"projected":{"entities":[{"text":"मनमोहन सिंह","type":"PER"}]},"rule":"eligible"}
+{"id":111,"validation_id":106,"projected":{"entities":[{"text":"मानव संसाधन विकास मंत्रालय ने छात्रों , शिक्षकों और अभिभावकों को मनो - सामाजिक सहायता प्रदान करने के लिए","type":"ORG"},{"text":"मनोदर्पण पोर्टल और हेल्पलाइन ( 8448440632 ) शुरू किया","type":"ORG"}]},"rule":"span over 8 words"}
+{"id":112,"validation_id":107,"projected":{"entities":[{"text":"जम्मू","type":"LOC"},{"text":"कश्मीर","type":"LOC"},{"text":"लद्दाख","type":"LOC"}]},"rule":"eligible"}
+{"id":113,"validation_id":108,"projected":{"entities":[{"text":"शॉटवेल","type":"ORG"}]},"rule":"eligible"}
+{"id":114,"validation_id":109,"projected":{"entities":[{"text":"परिषद","type":"ORG"}]},"rule":"eligible"}
+{"id":115,"validation_id":110,"projected":{"entities":[{"text":"मोनिवॉन्ग","type":"PER"}]},"rule":"eligible"}
+{"id":116,"validation_id":111,"projected":{"entities":[{"text":"मथुरा","type":"LOC"},{"text":"सेवायन ट्रस्ट","type":"ORG"}]},"rule":"eligible"}
+{"id":117,"validation_id":112,"projected":{"entities":[{"text":"कलाम","type":"PER"},{"text":"देश","type":"LOC"}]},"rule":"eligible"}
+{"id":118,"validation_id":113,"projected":{"entities":[{"text":"एसए बोबडे","type":"PER"},{"text":"धनन्जय वाई चन्द्रचूड","type":"PER"},{"text":"अशोक भूषण","type":"PER"},{"text":"एस अब्दुल नजीर","type":"PER"}]},"rule":"eligible"}
+{"id":119,"validation_id":114,"projected":{"entities":[]},"rule":"eligible"}
+{"id":120,"validation_id":115,"projected":{"entities":[{"text":"ई","type":"ORG"},{"text":"एग्रीटेक","type":"ORG"},{"text":"समाचार खेल","type":"ORG"}]},"rule":"outside 3–48 words"}
+{"id":121,"validation_id":116,"projected":{"entities":[{"text":"जलाल उद्दीन","type":"PER"},{"text":"तैमूरी","type":"LOC"}]},"rule":"eligible"}
+{"id":122,"validation_id":117,"projected":{"entities":[{"text":"रायपुर","type":"LOC"},{"text":"एजेंसी","type":"LOC"}]},"rule":"eligible"}
+{"id":126,"validation_id":119,"projected":{"entities":[{"text":"शाह","type":"PER"},{"text":"मोदी","type":"PER"}]},"rule":"eligible"}
+{"id":127,"validation_id":120,"projected":{"entities":[{"text":"भारत","type":"LOC"},{"text":"प्रणब मुखर्जी","type":"PER"},{"text":"हिमाचल प्रदेश","type":"LOC"}]},"rule":"eligible"}
+{"id":128,"validation_id":121,"projected":{"entities":[{"text":"एमओयू","type":"ORG"},{"text":"भारतीय रेल","type":"ORG"}]},"rule":"eligible"}
+{"id":129,"validation_id":122,"projected":{"entities":[{"text":"आर बाल्की","type":"PER"},{"text":"अरुणाचलम मुरुगनाथम","type":"PER"}]},"rule":"eligible"}
+{"id":130,"validation_id":123,"projected":{"entities":[{"text":"नई दिल्ली","type":"LOC"}]},"rule":"eligible"}
+{"id":131,"validation_id":124,"projected":{"entities":[{"text":"रोनाल कैल डे","type":"PER"},{"text":"कैशेल ब्लेक डे","type":"PER"}]},"rule":"eligible"}
+{"id":132,"validation_id":125,"projected":{"entities":[{"text":"आरटीआई","type":"ORG"}]},"rule":"eligible"}
+{"id":133,"validation_id":126,"projected":{"entities":[{"text":"दक्षिणी सूडान","type":"LOC"}]},"rule":"eligible"}
+{"id":134,"validation_id":127,"projected":{"entities":[{"text":"नायडू","type":"PER"}]},"rule":"eligible"}
+{"id":135,"validation_id":128,"projected":{"entities":[{"text":"मुंबई","type":"LOC"},{"text":"धीरूभाई","type":"LOC"}]},"rule":"eligible"}
+{"id":136,"validation_id":129,"projected":{"entities":[{"text":"वाराणसी","type":"LOC"}]},"rule":"eligible"}
+{"id":137,"validation_id":130,"projected":{"entities":[]},"rule":"eligible"}
+{"id":138,"validation_id":131,"projected":{"entities":[{"text":"भारत","type":"LOC"},{"text":"पाकिस्तान","type":"LOC"},{"text":"न्युयार्क","type":"LOC"}]},"rule":"eligible"}
+{"id":139,"validation_id":132,"projected":{"entities":[{"text":"अलीगढ़ मुस्लिम यूनिवर्सिटी","type":"ORG"}]},"rule":"eligible"}
+{"id":140,"validation_id":133,"projected":{"entities":[{"text":"ओंटारियो","type":"LOC"},{"text":"कनाडा","type":"LOC"},{"text":"मेपल लीफ क्रिकेट क्लब","type":"ORG"}]},"rule":"eligible"}
+{"id":141,"validation_id":134,"projected":{"entities":[{"text":"एएपीआई","type":"ORG"}]},"rule":"eligible"}
+{"id":142,"validation_id":135,"projected":{"entities":[]},"rule":"eligible"}
+{"id":143,"validation_id":136,"projected":{"entities":[{"text":"श्रीलंका","type":"LOC"}]},"rule":"eligible"}
+{"id":144,"validation_id":137,"projected":{"entities":[{"text":"भाजपा","type":"ORG"},{"text":"जम्मू","type":"ORG"}]},"rule":"eligible"}
+{"id":145,"validation_id":138,"projected":{"entities":[{"text":"कामराज - काली मंदिर","type":"LOC"},{"text":"हरिद्वार रेलवे स्टेशन","type":"LOC"}]},"rule":"eligible"}
+{"id":146,"validation_id":139,"projected":{"entities":[{"text":"कोहली","type":"PER"},{"text":"पोंटिग","type":"PER"}]},"rule":"eligible"}
+{"id":147,"validation_id":140,"projected":{"entities":[{"text":"मध्य प्रदेश","type":"LOC"}]},"rule":"eligible"}
+{"id":148,"validation_id":141,"projected":{"entities":[{"text":"एनएफडीसी","type":"ORG"},{"text":"फिल्म वित्त निगम","type":"ORG"}]},"rule":"eligible"}
+{"id":149,"validation_id":142,"projected":{"entities":[{"text":"भाजपा","type":"ORG"},{"text":"विधान परिषद","type":"ORG"},{"text":"जेडीएस","type":"ORG"},{"text":"कांग्रेस","type":"ORG"}]},"rule":"eligible"}
+{"id":150,"validation_id":143,"projected":{"entities":[{"text":"अमरीका राष्ट्रीय सुरक्षा परिषद में वरिष्ठ निदेशक लिजा कर्टिस","type":"PER"},{"text":"भारत में अमरीकी राजदूत केन जस्टर","type":"PER"}]},"rule":"span over 8 words"}
+{"id":151,"validation_id":144,"projected":{"entities":[{"text":"भाजपा","type":"ORG"},{"text":"कांग्रेस","type":"ORG"},{"text":"झामुमो","type":"ORG"}]},"rule":"eligible"}
+{"id":152,"validation_id":145,"projected":{"entities":[{"text":"राष्ट्रीय खेल विश्वविद्यालय","type":"ORG"}]},"rule":"eligible"}
+{"id":153,"validation_id":146,"projected":{"entities":[{"text":"शाम चौरासी","type":"PER"},{"text":"विधानसभा","type":"ORG"},{"text":"रवजोत सिंह","type":"PER"},{"text":"होशियारपुर","type":"LOC"}]},"rule":"eligible"}
+{"id":154,"validation_id":147,"projected":{"entities":[{"text":"एसपी देवरिया श्रीपति मिश्रा","type":"PER"}]},"rule":"eligible"}
+{"id":155,"validation_id":148,"projected":{"entities":[{"text":"आंध्र प्रदेश","type":"LOC"},{"text":"तेलंगाना","type":"LOC"},{"text":"टीजी","type":"ORG"},{"text":"कर्नाटक","type":"LOC"},{"text":"केरल","type":"LOC"},{"text":"तमिलनाडु","type":"LOC"},{"text":"राज्य","type":"LOC"}]},"rule":"eligible"}
+{"id":158,"validation_id":150,"projected":{"entities":[{"text":"कांग्रेसी","type":"ORG"},{"text":"अहमद पटेल","type":"PER"},{"text":"ठाकोर","type":"PER"},{"text":"भाजपा","type":"ORG"}]},"rule":"eligible"}
+{"id":159,"validation_id":151,"projected":{"entities":[{"text":"गृह मंत्रालय का एक नोडल सलाहकार निकाय , समन्वय पुलिस वायरलेस ( डीसीपीडब्ल्यू ) निदेशालय इस सम्मेलन का आयोजन कर","type":"ORG"}]},"rule":"span over 8 words"}
+{"id":160,"validation_id":152,"projected":{"entities":[]},"rule":"eligible"}
+{"id":161,"validation_id":153,"projected":{"entities":[{"text":"विधि आयोग","type":"ORG"}]},"rule":"outside 3–48 words"}
+{"id":162,"validation_id":154,"projected":{"entities":[{"text":"चीन","type":"LOC"},{"text":"आसियान","type":"LOC"},{"text":"भारत","type":"LOC"}]},"rule":"eligible"}
+{"id":163,"validation_id":155,"projected":{"entities":[{"text":"जहानाबाद","type":"LOC"},{"text":"सुदय यादव","type":"PER"},{"text":"जनता दल","type":"ORG"},{"text":"अभिराम शर्मा","type":"PER"}]},"rule":"eligible"}
+{"id":164,"validation_id":156,"projected":{"entities":[{"text":"मास","type":"PER"},{"text":"अमेरिका","type":"LOC"},{"text":"यूरोपीय मुद्रा कोष","type":"ORG"}]},"rule":"eligible"}
+{"id":166,"validation_id":158,"projected":{"entities":[{"text":"एसकेएम","type":"ORG"},{"text":"पवन कुमार चामलिंग","type":"PER"},{"text":"सिक्किम डेमोक्रेटिक फ्रंट","type":"ORG"},{"text":"एसडीएफ","type":"ORG"}]},"rule":"eligible"}
+{"id":167,"validation_id":159,"projected":{"entities":[{"text":"तरावड़ी","type":"LOC"}]},"rule":"eligible"}
+{"id":168,"validation_id":160,"projected":{"entities":[{"text":"सीआईआई","type":"ORG"},{"text":"फिक्की","type":"ORG"},{"text":"एसोचैम","type":"ORG"},{"text":"पीएचडीसीसीआई","type":"ORG"},{"text":"एआईएफपीए","type":"ORG"},{"text":"आईसीसी","type":"ORG"},{"text":"एफआईएनईआर","type":"ORG"},{"text":"डीआईसीसीआई","type":"ORG"},{"text":"टास्क फोर्स","type":"ORG"},{"text":"इन्वेस्ट इंडिया","type":"ORG"}]},"rule":"outside 3–48 words"}
+{"id":169,"validation_id":161,"projected":{"entities":[]},"rule":"eligible"}
+{"id":170,"validation_id":162,"projected":{"entities":[{"text":"बांधवगढ़ साम्राज्य","type":"LOC"}]},"rule":"eligible"}
+{"id":171,"validation_id":163,"projected":{"entities":[{"text":"अमेरिका","type":"LOC"}]},"rule":"eligible"}
+{"id":174,"validation_id":165,"projected":{"entities":[{"text":"दीपक गुप्ता","type":"PER"},{"text":"संजीव खन्ना","type":"PER"}]},"rule":"eligible"}
+{"id":175,"validation_id":166,"projected":{"entities":[{"text":"मुंबई","type":"LOC"}]},"rule":"eligible"}
+{"id":176,"validation_id":167,"projected":{"entities":[{"text":"सिविल अस्पताल","type":"LOC"}]},"rule":"eligible"}
+{"id":180,"validation_id":169,"projected":{"entities":[{"text":"द न्यूयॉर्क टाइम्स","type":"ORG"},{"text":"ए . ओ . स्कॉट","type":"PER"},{"text":"X - मेन ऑरिजिंसः वूल्वरिन","type":"PER"}]},"rule":"outside 3–48 words"}
+{"id":181,"validation_id":170,"projected":{"entities":[{"text":"जापान","type":"LOC"},{"text":"ताइवान","type":"LOC"},{"text":"चीन","type":"LOC"},{"text":"लैटिन अमेरिका","type":"LOC"}]},"rule":"eligible"}
+{"id":182,"validation_id":171,"projected":{"entities":[{"text":"क्रिप्टन","type":"ORG"}]},"rule":"eligible"}
+{"id":183,"validation_id":172,"projected":{"entities":[{"text":"भारत","type":"LOC"}]},"rule":"eligible"}
+{"id":184,"validation_id":173,"projected":{"entities":[{"text":"एनडीआरएफ","type":"ORG"},{"text":"एसडीआरएफ","type":"ORG"},{"text":"श्रीकाकुलम","type":"LOC"},{"text":"विजयनगरम","type":"LOC"}]},"rule":"eligible"}
+{"id":185,"validation_id":174,"projected":{"entities":[{"text":"पहलगाम","type":"LOC"}]},"rule":"eligible"}
+{"id":186,"validation_id":175,"projected":{"entities":[{"text":"ब्रिटिश गयाना","type":"LOC"},{"text":"संयुक्त द्वीप","type":"LOC"}]},"rule":"eligible"}
+{"id":187,"validation_id":176,"projected":{"entities":[]},"rule":"eligible"}
+{"id":188,"validation_id":177,"projected":{"entities":[{"text":"किरेन रिजिजू","type":"PER"}]},"rule":"eligible"}
+{"id":189,"validation_id":178,"projected":{"entities":[{"text":"सी","type":"ORG"},{"text":"नाबम रबिया","type":"PER"},{"text":"बामग फेलिक्स","type":"PER"},{"text":"अरुणाचल प्रदेश विधान सभा","type":"ORG"},{"text":"सी","type":"ORG"}]},"rule":"eligible"}
+{"id":190,"validation_id":179,"projected":{"entities":[{"text":"सिंह","type":"PER"}]},"rule":"eligible"}
+{"id":191,"validation_id":180,"projected":{"entities":[{"text":"जम्मू","type":"LOC"},{"text":"अहमदाबाद","type":"LOC"},{"text":"भुवनेश्वर","type":"LOC"},{"text":"कोलकाता","type":"LOC"},{"text":"डिंडीगुल","type":"LOC"}]},"rule":"eligible"}
+{"id":194,"validation_id":182,"projected":{"entities":[{"text":"एएनआई","type":"ORG"},{"text":"येचुरी","type":"PER"},{"text":"संघ","type":"ORG"}]},"rule":"eligible"}
+{"id":207,"validation_id":185,"projected":{"entities":[{"text":"मनमोहन सिंह","type":"PER"}]},"rule":"eligible"}
+{"id":208,"validation_id":186,"projected":{"entities":[{"text":"शिल्पा शेट्टी","type":"PER"},{"text":"राज कुंद्रा","type":"PER"}]},"rule":"eligible"}
+{"id":209,"validation_id":187,"projected":{"entities":[{"text":"अपर्याप्त पूंजी","type":"ORG"}]},"rule":"eligible"}
+{"id":210,"validation_id":188,"projected":{"entities":[{"text":"रोहित","type":"PER"},{"text":"शाहरुख खान","type":"PER"},{"text":"काजोल","type":"PER"},{"text":"वरुण धवन","type":"PER"},{"text":"कृति सेनन","type":"PER"}]},"rule":"eligible"}
+{"id":211,"validation_id":189,"projected":{"entities":[{"text":"दिल्ली","type":"LOC"}]},"rule":"eligible"}
+{"id":212,"validation_id":190,"projected":{"entities":[{"text":"आंध्र कांग्रेस सेवादल","type":"ORG"},{"text":"श्रीकाकुलम","type":"LOC"},{"text":"पलासा","type":"LOC"},{"text":"कांग्रेस सेवादल","type":"ORG"}]},"rule":"eligible"}
+{"id":213,"validation_id":191,"projected":{"entities":[{"text":"खान मंत्रालय प्रभाव : पृष्ठभूमि :","type":"ORG"},{"text":"भारत सरकार द्वारा","type":"ORG"},{"text":"एनआईएमएच की","type":"ORG"}]},"rule":"case marker at edge"}
+{"id":214,"validation_id":192,"projected":{"entities":[{"text":"एदल सिंह कंषाना","type":"PER"},{"text":"सुमावली","type":"ORG"},{"text":"गिर्राज दंडोतिया","type":"PER"},{"text":"दिमनी","type":"ORG"},{"text":"ओपीएस भदौरिया","type":"ORG"},{"text":"मेहगांव","type":"ORG"},{"text":"कांग्रेस","type":"ORG"}]},"rule":"eligible"}
+{"id":215,"validation_id":193,"projected":{"entities":[{"text":"आईपी","type":"ORG"}]},"rule":"eligible"}
+{"id":216,"validation_id":194,"projected":{"entities":[{"text":"संयुक्त राज्य अमेरिका","type":"LOC"},{"text":"जापान","type":"LOC"}]},"rule":"eligible"}
+{"id":219,"validation_id":196,"projected":{"entities":[{"text":"कर्नाटकः","type":"LOC"},{"text":"कर्नाटक","type":"LOC"}]},"rule":"eligible"}
+{"id":220,"validation_id":197,"projected":{"entities":[{"text":"नागरिक उड्डयन","type":"ORG"},{"text":"एयर इंडिया","type":"ORG"}]},"rule":"eligible"}
+{"id":221,"validation_id":198,"projected":{"entities":[{"text":"सहकारी अपील न्यायालयों","type":"ORG"}]},"rule":"eligible"}
+{"id":222,"validation_id":199,"projected":{"entities":[{"text":"एसआईटी","type":"ORG"}]},"rule":"eligible"}
+{"id":223,"validation_id":200,"projected":{"entities":[{"text":"एलआईसी कर","type":"ORG"}]},"rule":"eligible"}
+{"id":225,"validation_id":202,"projected":{"entities":[{"text":"तृणमूल कांग्रेस","type":"ORG"},{"text":"डेरेक ओ ब्रायन","type":"PER"},{"text":"लोकसभा","type":"ORG"},{"text":"विधानसभाओं","type":"ORG"}]},"rule":"eligible"}
+{"id":226,"validation_id":203,"projected":{"entities":[{"text":"पर्थ स्कॉर्चर्स","type":"ORG"},{"text":"मिचेल मार्श","type":"PER"},{"text":"जेसन रॉय , कैमरून बैनक्रॉफ्ट","type":"PER"},{"text":"एश्टन","type":"PER"},{"text":"लियाम लिविंगस्टोन","type":"PER"},{"text":"कैमरून ग्रीन","type":"PER"},{"text":"आरोन हार्डी","type":"PER"},{"text":"जोश इंग्लिस","type":"PER"},{"text":"फवाद अहमद , कैमरन गैनन","type":"PER"},{"text":"मैट केली","type":"PER"},{"text":"जोएल","type":"PER"},{"text":"पेरिस , कर्टिस","type":"PER"},{"text":"पैटरसन , एंड्रयू","type":"PER"},{"text":"सैम व्हिटमैन","type":"PER"},{"text":"झाए रिचर्डसन","type":"PER"},{"text":"एश्टन टर्नर","type":"PER"}]},"rule":"outside 3–48 words"}
+{"id":227,"validation_id":204,"projected":{"entities":[{"text":"कांग्रेस","type":"ORG"},{"text":"राहुल गांधी","type":"PER"}]},"rule":"eligible"}
+{"id":228,"validation_id":205,"projected":{"entities":[{"text":"नरेंद्र मोदी","type":"PER"}]},"rule":"eligible"}
+{"id":229,"validation_id":206,"projected":{"entities":[{"text":"श्रीकांत दातार","type":"PER"},{"text":"हार्वर्ड बिजनेस स्कूल","type":"ORG"}]},"rule":"eligible"}
+{"id":230,"validation_id":207,"projected":{"entities":[{"text":"बांग्लादेश","type":"LOC"}]},"rule":"eligible"}
+{"id":231,"validation_id":208,"projected":{"entities":[{"text":"LOGINV","type":"ORG"}]},"rule":"eligible"}
+{"id":232,"validation_id":209,"projected":{"entities":[{"text":"बिल्गा","type":"PER"},{"text":"लोलहवीं","type":"PER"}]},"rule":"eligible"}
+{"id":233,"validation_id":210,"projected":{"entities":[{"text":"डीआरडीओ","type":"ORG"}]},"rule":"eligible"}
+{"id":234,"validation_id":211,"projected":{"entities":[{"text":"भारत","type":"LOC"},{"text":"जॉन डुरस्ट","type":"PER"},{"text":"हरमनप्रीत","type":"PER"}]},"rule":"eligible"}
+{"id":235,"validation_id":212,"projected":{"entities":[{"text":"पश्चिम मोसुल","type":"LOC"},{"text":"बादुश","type":"LOC"},{"text":"आईएसआईएस","type":"ORG"}]},"rule":"eligible"}
+{"id":236,"validation_id":213,"projected":{"entities":[{"text":"केन्द्र","type":"ORG"},{"text":"गूगल","type":"ORG"},{"text":"ट्वीटर","type":"ORG"},{"text":"ट्यूब","type":"ORG"}]},"rule":"eligible"}
+{"id":239,"validation_id":215,"projected":{"entities":[{"text":"सीक्वेंस","type":"ORG"}]},"rule":"eligible"}
+{"id":240,"validation_id":216,"projected":{"entities":[{"text":"रिलायंस इंडस्ट्रीज","type":"ORG"}]},"rule":"eligible"}
+{"id":241,"validation_id":217,"projected":{"entities":[{"text":"कश्मीर","type":"LOC"},{"text":"आईजीपी कश्मीर","type":"ORG"},{"text":"यात्रा","type":"LOC"}]},"rule":"eligible"}
+{"id":242,"validation_id":218,"projected":{"entities":[{"text":"मेक","type":"ORG"},{"text":"भारत","type":"LOC"}]},"rule":"eligible"}
+{"id":243,"validation_id":219,"projected":{"entities":[{"text":"चुनाव आयोग","type":"ORG"},{"text":"भारद्वाज","type":"ORG"}]},"rule":"eligible"}
+{"id":244,"validation_id":220,"projected":{"entities":[{"text":"सुनिधि चौहान","type":"PER"},{"text":"नवराज हंस","type":"PER"}]},"rule":"eligible"}
+{"id":245,"validation_id":221,"projected":{"entities":[{"text":"सरदार साहब","type":"PER"}]},"rule":"eligible"}
+{"id":246,"validation_id":222,"projected":{"entities":[{"text":"नरेन्द्र मोदी","type":"PER"}]},"rule":"eligible"}
+{"id":247,"validation_id":223,"projected":{"entities":[{"text":"चटर्जी","type":"PER"}]},"rule":"eligible"}
+{"id":248,"validation_id":224,"projected":{"entities":[{"text":"सिक्स सिग्मा","type":"ORG"}]},"rule":"eligible"}
+{"id":250,"validation_id":226,"projected":{"entities":[{"text":"प्रशासन","type":"ORG"}]},"rule":"eligible"}
+{"id":251,"validation_id":227,"projected":{"entities":[{"text":"राष्ट्रीय लोक अदालतें","type":"ORG"},{"text":"सर्वोच्च न्यायालय","type":"ORG"},{"text":"उच्च न्यायालयों","type":"ORG"},{"text":"जिला न्यायालयों","type":"ORG"},{"text":"ताल्लुक","type":"ORG"}]},"rule":"eligible"}
+{"id":252,"validation_id":228,"projected":{"entities":[{"text":"पेकनबरू","type":"LOC"},{"text":"मारहम पेकन","type":"LOC"}]},"rule":"eligible"}
+{"id":253,"validation_id":229,"projected":{"entities":[{"text":"पालक","type":"PER"}]},"rule":"eligible"}
+{"id":254,"validation_id":230,"projected":{"entities":[{"text":"कोंगारी राष्ट्रीय उद्यान","type":"LOC"}]},"rule":"eligible"}
+{"id":255,"validation_id":231,"projected":{"entities":[{"text":"अमित शाह","type":"PER"},{"text":"पश्चिम बंगाल","type":"LOC"}]},"rule":"eligible"}
+{"id":256,"validation_id":232,"projected":{"entities":[{"text":"ऍरिस","type":"PER"}]},"rule":"eligible"}
+{"id":257,"validation_id":233,"projected":{"entities":[{"text":"कुमार रामजली","type":"PER"},{"text":"अमेरिका","type":"LOC"}]},"rule":"eligible"}
+{"id":258,"validation_id":234,"projected":{"entities":[{"text":"श्री नरेन्द्र मोदी","type":"PER"},{"text":"देश के आईटी","type":"ORG"}]},"rule":"eligible"}
+{"id":259,"validation_id":235,"projected":{"entities":[{"text":"भारत","type":"LOC"}]},"rule":"eligible"}
+{"id":260,"validation_id":236,"projected":{"entities":[{"text":"महाराष्ट्र","type":"LOC"},{"text":"उद्धव ठाकरे","type":"PER"},{"text":"शिवसेना","type":"ORG"},{"text":"नेशनलिस्ट कांग्रेस पार्टी","type":"ORG"},{"text":"एनसीपी","type":"ORG"}]},"rule":"eligible"}
+{"id":261,"validation_id":237,"projected":{"entities":[{"text":"रामफौसा","type":"PER"},{"text":"नेशनल यूनियन ऑफ मिनवर्कर्स","type":"ORG"},{"text":"NUM","type":"ORG"}]},"rule":"eligible"}
+{"id":262,"validation_id":238,"projected":{"entities":[]},"rule":"eligible"}
+{"id":263,"validation_id":239,"projected":{"entities":[{"text":"की गई थी और पर्यटन मंत्रालय","type":"ORG"},{"text":"स्वच्छ भारत मिशन","type":"ORG"},{"text":"प्रोजेक्ट मॉनिटरिंग यूनिट","type":"ORG"}]},"rule":"case marker at edge"}
+{"id":264,"validation_id":240,"projected":{"entities":[{"text":"अरविंद केजरीवाल","type":"PER"}]},"rule":"eligible"}
+{"id":265,"validation_id":241,"projected":{"entities":[{"text":"यूरोप","type":"LOC"}]},"rule":"eligible"}
+{"id":266,"validation_id":242,"projected":{"entities":[{"text":"अनुपम खेर","type":"PER"},{"text":"मनमोहन सिंह","type":"PER"}]},"rule":"eligible"}
+{"id":267,"validation_id":243,"projected":{"entities":[{"text":"सुरजीत","type":"PER"},{"text":"डीजीसीईआई","type":"ORG"},{"text":"जोनल यूनिट","type":"ORG"},{"text":"बंगलूरू","type":"LOC"}]},"rule":"eligible"}
+{"id":268,"validation_id":244,"projected":{"entities":[]},"rule":"eligible"}
+{"id":269,"validation_id":245,"projected":{"entities":[{"text":"भाजपा","type":"ORG"},{"text":"सज्जाद लोन","type":"PER"}]},"rule":"eligible"}
+{"id":270,"validation_id":246,"projected":{"entities":[{"text":"सुशील इकलौते","type":"PER"}]},"rule":"eligible"}
+{"id":271,"validation_id":247,"projected":{"entities":[{"text":"दिग्विजय त्रिवेदी","type":"PER"},{"text":"पालघर साधु","type":"LOC"},{"text":"दहानू","type":"LOC"}]},"rule":"eligible"}
+{"id":277,"validation_id":249,"projected":{"entities":[{"text":"डुप्री","type":"LOC"},{"text":"संयुक्त राज्य अमेरिका","type":"LOC"},{"text":"दक्षिण डकोटा","type":"LOC"},{"text":"ज़ीबैक काउण्टी","type":"LOC"}]},"rule":"eligible"}
+{"id":280,"validation_id":251,"projected":{"entities":[{"text":"प्रतिष्ठान पठानकोट","type":"LOC"}]},"rule":"eligible"}
+{"id":281,"validation_id":252,"projected":{"entities":[{"text":"राकेश अस्थाना","type":"PER"}]},"rule":"eligible"}
+{"id":282,"validation_id":253,"projected":{"entities":[{"text":"भारत","type":"LOC"}]},"rule":"eligible"}
+{"id":283,"validation_id":254,"projected":{"entities":[{"text":"IED","type":"ORG"},{"text":"पाकिस्तान","type":"LOC"}]},"rule":"eligible"}
+{"id":284,"validation_id":255,"projected":{"entities":[{"text":"कुरुक्षेत्र","type":"LOC"},{"text":"हप्र","type":"LOC"}]},"rule":"eligible"}
+{"id":285,"validation_id":256,"projected":{"entities":[{"text":"नित्यानंद राय","type":"PER"},{"text":"नई दिल्ली","type":"LOC"},{"text":"एलपीएआई","type":"ORG"}]},"rule":"eligible"}
+{"id":286,"validation_id":257,"projected":{"entities":[{"text":"बैटल्शिप","type":"ORG"}]},"rule":"outside 3–48 words"}
+{"id":288,"validation_id":259,"projected":{"entities":[{"text":"ईएफसी","type":"ORG"}]},"rule":"eligible"}
+{"id":289,"validation_id":260,"projected":{"entities":[{"text":"जगीर","type":"PER"}]},"rule":"eligible"}
+{"id":290,"validation_id":261,"projected":{"entities":[{"text":"क्रोएशिया","type":"LOC"}]},"rule":"eligible"}
+{"id":291,"validation_id":262,"projected":{"entities":[{"text":"अनुपम खेर","type":"PER"}]},"rule":"eligible"}
+{"id":292,"validation_id":263,"projected":{"entities":[{"text":"चीन","type":"LOC"}]},"rule":"eligible"}
+{"id":293,"validation_id":264,"projected":{"entities":[]},"rule":"eligible"}
+{"id":294,"validation_id":265,"projected":{"entities":[{"text":"कुंजुम ला","type":"LOC"},{"text":"रोहतांग ला","type":"LOC"},{"text":"चंद्र ताल झील","type":"LOC"}]},"rule":"eligible"}
+{"id":295,"validation_id":266,"projected":{"entities":[{"text":"बीजेपी","type":"ORG"}]},"rule":"eligible"}
+{"id":296,"validation_id":267,"projected":{"entities":[{"text":"जम्मू","type":"LOC"},{"text":"कश्मीर","type":"LOC"},{"text":"केन्द्र सरकार","type":"ORG"},{"text":"अखनूर","type":"LOC"},{"text":"पीयूष गोयल","type":"PER"},{"text":"जम्मू - कश्मीर","type":"ORG"}]},"rule":"outside 3–48 words"}
+{"id":297,"validation_id":268,"projected":{"entities":[{"text":"पंजाब","type":"LOC"},{"text":"हरियाणा","type":"LOC"},{"text":"प्रदेश","type":"LOC"},{"text":"तमिलनाडु","type":"ORG"},{"text":"उत्तराखंड","type":"LOC"},{"text":"चंडीगढ़","type":"LOC"},{"text":"जम्मू - कश्मीर","type":"ORG"},{"text":"केरल","type":"LOC"}]},"rule":"eligible"}
+{"id":298,"validation_id":269,"projected":{"entities":[{"text":"लुआ","type":"PER"}]},"rule":"eligible"}
+{"id":299,"validation_id":270,"projected":{"entities":[{"text":"एश्टन","type":"PER"},{"text":"वाहन","type":"PER"},{"text":"रसेल","type":"LOC"},{"text":"स्वांस्टन स्ट्रीट","type":"LOC"},{"text":"बुर्के","type":"LOC"}]},"rule":"eligible"}
+{"id":300,"validation_id":271,"projected":{"entities":[{"text":"मण्डी","type":"LOC"},{"text":"खयूरी","type":"LOC"},{"text":"बागी","type":"LOC"},{"text":"विद्युत परियोजना","type":"ORG"},{"text":"हिमाचल प्रदेश","type":"LOC"}]},"rule":"outside 3–48 words"}
+{"id":301,"validation_id":272,"projected":{"entities":[{"text":"राकेश ओमप्रकाश मेहरा","type":"PER"}]},"rule":"eligible"}
+{"id":302,"validation_id":273,"projected":{"entities":[{"text":"केआरएसपीएल","type":"ORG"},{"text":"गौरी","type":"PER"},{"text":"खान","type":"PER"},{"text":"जूही","type":"PER"},{"text":"केकेआर","type":"ORG"}]},"rule":"eligible"}
+{"id":303,"validation_id":274,"projected":{"entities":[{"text":"लेह - लद्दाख","type":"LOC"},{"text":"करगिल","type":"LOC"},{"text":"सियाचिन","type":"LOC"},{"text":"रिजांगला","type":"LOC"},{"text":"गलवान","type":"LOC"}]},"rule":"outside 3–48 words"}
+{"id":304,"validation_id":275,"projected":{"entities":[{"text":"भारत","type":"LOC"},{"text":"भूटान","type":"LOC"}]},"rule":"eligible"}
+{"id":305,"validation_id":276,"projected":{"entities":[{"text":"अहवाज","type":"LOC"}]},"rule":"eligible"}
+{"id":306,"validation_id":277,"projected":{"entities":[{"text":"दिल्ली","type":"LOC"},{"text":"तरकश","type":"LOC"},{"text":"दीपक","type":"LOC"},{"text":"पश्चिमी बेड़ा","type":"ORG"},{"text":"रवनीत सिंह","type":"PER"},{"text":"कुवैत","type":"LOC"}]},"rule":"eligible"}
+{"id":307,"validation_id":278,"projected":{"entities":[{"text":"आइपीएल","type":"ORG"},{"text":"गवर्निंग काउंसिल","type":"ORG"}]},"rule":"eligible"}
+{"id":308,"validation_id":279,"projected":{"entities":[{"text":"क्यूबा","type":"LOC"}]},"rule":"eligible"}
+{"id":309,"validation_id":280,"projected":{"entities":[{"text":"श्रीभारत","type":"PER"},{"text":"बालकृष्ण","type":"PER"},{"text":"लोकेश","type":"PER"},{"text":"मंगलागिरी","type":"LOC"},{"text":"श्रीभारत","type":"PER"},{"text":"विशाखापत्तनम","type":"LOC"}]},"rule":"eligible"}
+{"id":310,"validation_id":281,"projected":{"entities":[{"text":"बालटाल","type":"LOC"},{"text":"पहलगाम","type":"LOC"}]},"rule":"eligible"}
+{"id":311,"validation_id":282,"projected":{"entities":[{"text":"विधि आयोग","type":"ORG"},{"text":"भारत","type":"LOC"}]},"rule":"outside 3–48 words"}
+{"id":312,"validation_id":283,"projected":{"entities":[{"text":"सलमान","type":"PER"},{"text":"कटरीना कैफ","type":"PER"}]},"rule":"eligible"}
+{"id":313,"validation_id":284,"projected":{"entities":[{"text":"राजग","type":"ORG"},{"text":"भाजपा","type":"ORG"},{"text":"जद ( यू","type":"ORG"},{"text":"लोजपा","type":"ORG"}]},"rule":"eligible"}
+{"id":314,"validation_id":285,"projected":{"entities":[]},"rule":"eligible"}
+{"id":315,"validation_id":286,"projected":{"entities":[]},"rule":"eligible"}
+{"id":316,"validation_id":287,"projected":{"entities":[{"text":"अजित पवार","type":"PER"},{"text":"महाराष्ट्र","type":"LOC"}]},"rule":"eligible"}
+{"id":317,"validation_id":288,"projected":{"entities":[{"text":"अशोक वाजपेयी","type":"PER"},{"text":"जेरी पिंटो","type":"PER"},{"text":"इसा भास्कर","type":"PER"},{"text":"जीत थायिल","type":"PER"},{"text":"शम्सुल इस्लाम","type":"PER"},{"text":"टीएम कृष्णा","type":"PER"},{"text":"सबा दीवान","type":"PER"}]},"rule":"outside 3–48 words"}
+{"id":318,"validation_id":289,"projected":{"entities":[{"text":"नायडू","type":"PER"},{"text":"स्वामी विवेकानंद","type":"PER"},{"text":"पश्चिम","type":"LOC"}]},"rule":"eligible"}
+{"id":319,"validation_id":290,"projected":{"entities":[{"text":"अंबाला","type":"LOC"},{"text":"निस","type":"LOC"}]},"rule":"eligible"}
+{"id":320,"validation_id":291,"projected":{"entities":[]},"rule":"eligible"}
+{"id":321,"validation_id":292,"projected":{"entities":[{"text":"तेलंगानाः","type":"ORG"},{"text":"असदुद्दीन ओवैसी","type":"PER"},{"text":"मुतंगी मस्जिद","type":"LOC"},{"text":"कोर्ट","type":"ORG"}]},"rule":"eligible"}
+{"id":322,"validation_id":293,"projected":{"entities":[{"text":"दिल्ली","type":"LOC"}]},"rule":"eligible"}
+{"id":323,"validation_id":294,"projected":{"entities":[{"text":"कांग्रेस","type":"ORG"},{"text":"मिलिंद देवड़ा","type":"PER"},{"text":"अब्दुल्ला","type":"PER"}]},"rule":"eligible"}
+{"id":325,"validation_id":296,"projected":{"entities":[{"text":"पंचायत राज अधिनयम","type":"ORG"}]},"rule":"eligible"}
+{"id":326,"validation_id":297,"projected":{"entities":[{"text":"वाणिज्य और उद्योग","type":"ORG"},{"text":"ज्योतिरादित्य एम . सिंधिया","type":"PER"},{"text":"मर्कोसर","type":"ORG"},{"text":"पीटीए","type":"ORG"},{"text":"लैटिन अमरीका","type":"LOC"}]},"rule":"eligible"}
+{"id":327,"validation_id":298,"projected":{"entities":[{"text":"साउथ अफ्रीका","type":"LOC"},{"text":"फाफ डु प्लेसिस","type":"PER"},{"text":"डील एगर , एडेन मार्कराम","type":"PER"},{"text":"हाशिम अमला , थेनिस","type":"PER"},{"text":"दे ब्रूने ,","type":"PER"},{"text":"किंटोन डिकाक","type":"PER"},{"text":"केशव महाराज","type":"PER"},{"text":"मौरिस , वेर्नोन फिलैंडर , कागिसो","type":"PER"},{"text":"एंडिले फेलुकवायो","type":"PER"},{"text":"लुंगी एंगिडि","type":"PER"},{"text":"डुआने ओलिवियर","type":"PER"}]},"rule":"outside 3–48 words"}
+{"id":328,"validation_id":299,"projected":{"entities":[{"text":"पंकज","type":"PER"}]},"rule":"eligible"}
+{"id":329,"validation_id":300,"projected":{"entities":[{"text":"यूनिक आइडेंटिफिकेशन अथॉरिटी ऑफ इंडिया","type":"ORG"},{"text":"यूआईडीएआई","type":"ORG"},{"text":"mAadhaar","type":"ORG"}]},"rule":"eligible"}
+{"id":330,"validation_id":301,"projected":{"entities":[{"text":"होली एंजेल्स के आरसी चर्च","type":"LOC"},{"text":"हेल","type":"LOC"},{"text":"डेनिएला लॉयड","type":"PER"},{"text":"लंदन","type":"LOC"},{"text":"इंग्लैंड","type":"LOC"}]},"rule":"outside 3–48 words"}
+{"id":335,"validation_id":303,"projected":{"entities":[{"text":"मूसा","type":"PER"},{"text":"वॉट्सएप","type":"ORG"},{"text":"ग्रुप और टेलिग्राम","type":"ORG"}]},"rule":"eligible"}
+{"id":336,"validation_id":304,"projected":{"entities":[{"text":"वाजपेयी","type":"PER"}]},"rule":"eligible"}
+{"id":337,"validation_id":305,"projected":{"entities":[{"text":"जिंदल","type":"ORG"},{"text":"अभिमन्यु जिंदल","type":"PER"},{"text":"एचएनएस","type":"ORG"},{"text":"भारतीय रक्षा क्षेत्र","type":"ORG"}]},"rule":"eligible"}
+{"id":338,"validation_id":306,"projected":{"entities":[{"text":"पर्यावरण , वन एवं जलवायु परिवर्तन मंत्रालय","type":"ORG"}]},"rule":"eligible"}
+{"id":339,"validation_id":307,"projected":{"entities":[{"text":"दिव्येंदु शर्मा","type":"PER"},{"text":"शुक्राणु","type":"PER"}]},"rule":"eligible"}
+{"id":340,"validation_id":308,"projected":{"entities":[{"text":"हिमांशी","type":"PER"}]},"rule":"eligible"}
+{"id":341,"validation_id":309,"projected":{"entities":[{"text":"तिवारी","type":"PER"},{"text":"जॉयदीप मुखर्जी","type":"PER"}]},"rule":"eligible"}
+{"id":342,"validation_id":310,"projected":{"entities":[]},"rule":"eligible"}
+{"id":343,"validation_id":311,"projected":{"entities":[{"text":"भारत","type":"LOC"}]},"rule":"eligible"}
+{"id":344,"validation_id":312,"projected":{"entities":[{"text":"अलेप्पो","type":"LOC"},{"text":"नदी","type":"LOC"}]},"rule":"outside 3–48 words"}
+{"id":345,"validation_id":313,"projected":{"entities":[{"text":"शाहिद कपूर","type":"PER"},{"text":"महारावल रतन सिंह","type":"PER"},{"text":"रणवीर सिंह","type":"PER"},{"text":"अलाउद्दीन खिलजी","type":"PER"}]},"rule":"eligible"}
+{"id":351,"validation_id":316,"projected":{"entities":[{"text":"संजय दत्त","type":"PER"}]},"rule":"eligible"}
+{"id":352,"validation_id":317,"projected":{"entities":[{"text":"फेबर एंड फेबर","type":"ORG"},{"text":"काजुओ इशिगुरो","type":"PER"}]},"rule":"eligible"}
+{"id":353,"validation_id":318,"projected":{"entities":[]},"rule":"eligible"}
+{"id":359,"validation_id":320,"projected":{"entities":[]},"rule":"eligible"}
+{"id":360,"validation_id":321,"projected":{"entities":[]},"rule":"eligible"}
+{"id":361,"validation_id":322,"projected":{"entities":[{"text":"तकहर","type":"LOC"},{"text":"अब्दुल रहमान अक्ताश","type":"PER"},{"text":"बादख्शान","type":"LOC"},{"text":"ताकहर","type":"LOC"},{"text":"काबुल","type":"LOC"}]},"rule":"eligible"}
+{"id":362,"validation_id":323,"projected":{"entities":[{"text":"वरुण धवन","type":"PER"},{"text":"श्रद्धा कपूर","type":"PER"}]},"rule":"eligible"}
+{"id":368,"validation_id":325,"projected":{"entities":[{"text":"गृह मंत्रालय","type":"ORG"},{"text":"जम्मू","type":"LOC"},{"text":"कश्मीर","type":"LOC"}]},"rule":"eligible"}
+{"id":369,"validation_id":326,"projected":{"entities":[{"text":"खान","type":"PER"},{"text":"भारत","type":"LOC"},{"text":"पाकिस्तान","type":"LOC"}]},"rule":"eligible"}
+{"id":370,"validation_id":327,"projected":{"entities":[{"text":"लश्कर - ए - तैयबा","type":"ORG"}]},"rule":"eligible"}
+{"id":373,"validation_id":329,"projected":{"entities":[{"text":"वडोदरा जंक्शन","type":"LOC"},{"text":"बड़ौदा सिटी जंक्शन","type":"LOC"},{"text":"BRC","type":"ORG"},{"text":"वड़ोदरा","type":"LOC"},{"text":"गुजरात","type":"LOC"}]},"rule":"eligible"}
+{"id":374,"validation_id":330,"projected":{"entities":[{"text":"पंजाब","type":"LOC"},{"text":"नवजोत सिंह सिद्धू","type":"PER"},{"text":"पंजाब","type":"LOC"}]},"rule":"eligible"}
+{"id":375,"validation_id":331,"projected":{"entities":[{"text":"आगरा","type":"LOC"},{"text":"पं बबनराव हल्दांकर","type":"PER"},{"text":"अरुण द्रविड़","type":"PER"},{"text":"गानसरस्वती किशोरीताई अमोनकर","type":"PER"}]},"rule":"eligible"}
+{"id":376,"validation_id":332,"projected":{"entities":[{"text":"अम्बाला","type":"ORG"},{"text":"हप्र","type":"ORG"}]},"rule":"eligible"}
+{"id":377,"validation_id":333,"projected":{"entities":[]},"rule":"eligible"}
+{"id":378,"validation_id":334,"projected":{"entities":[{"text":"झांसी","type":"LOC"}]},"rule":"eligible"}
+{"id":379,"validation_id":335,"projected":{"entities":[]},"rule":"eligible"}
+{"id":383,"validation_id":337,"projected":{"entities":[{"text":"विपक्ष","type":"ORG"}]},"rule":"eligible"}
+{"id":384,"validation_id":338,"projected":{"entities":[{"text":"भारतीय खेल प्राधिकरण","type":"ORG"},{"text":"साई","type":"ORG"},{"text":"बेंगलुरू","type":"LOC"}]},"rule":"eligible"}
+{"id":385,"validation_id":339,"projected":{"entities":[{"text":"ऑस्ट्रेलिया","type":"LOC"}]},"rule":"eligible"}
+{"id":386,"validation_id":340,"projected":{"entities":[]},"rule":"eligible"}
+{"id":387,"validation_id":341,"projected":{"entities":[]},"rule":"eligible"}
+{"id":388,"validation_id":342,"projected":{"entities":[{"text":"राहुल गांधी","type":"PER"}]},"rule":"eligible"}
+{"id":389,"validation_id":343,"projected":{"entities":[{"text":"बैंक ऑफ महाराष्ट्र","type":"ORG"},{"text":"यूको बैंक","type":"ORG"},{"text":"यूनाइटेड बैंक ऑफ इंडिया","type":"ORG"}]},"rule":"eligible"}
+{"id":390,"validation_id":344,"projected":{"entities":[{"text":"बिहार","type":"LOC"}]},"rule":"eligible"}
+{"id":391,"validation_id":345,"projected":{"entities":[{"text":"कलकत्ता मैथमेटिकल सोसायटी के बुलेटिन","type":"ORG"}]},"rule":"eligible"}
+{"id":392,"validation_id":346,"projected":{"entities":[{"text":"मोहम्मद","type":"PER"}]},"rule":"eligible"}
+{"id":393,"validation_id":347,"projected":{"entities":[{"text":"दीपक डोबरियाल","type":"PER"},{"text":"नंदिता पाटकर","type":"PER"}]},"rule":"eligible"}
+{"id":394,"validation_id":348,"projected":{"entities":[{"text":"कला मंदिर","type":"LOC"}]},"rule":"eligible"}
+{"id":395,"validation_id":349,"projected":{"entities":[{"text":"भारतीय उच्चायोग","type":"ORG"},{"text":"आर बी सोहरन","type":"PER"},{"text":"संतोष कुमार","type":"PER"},{"text":"इस्लामाबाद","type":"LOC"},{"text":"वाघा","type":"LOC"}]},"rule":"eligible"}
+{"id":396,"validation_id":350,"projected":{"entities":[{"text":"गाजियाबाद","type":"ORG"}]},"rule":"outside 3–48 words"}
+{"id":397,"validation_id":351,"projected":{"entities":[{"text":"पंजाब दुकानें तथा वाणिज्यिक प्रतिष्ठान","type":"ORG"}]},"rule":"eligible"}
+{"id":398,"validation_id":352,"projected":{"entities":[]},"rule":"eligible"}
+{"id":399,"validation_id":353,"projected":{"entities":[]},"rule":"eligible"}
+{"id":400,"validation_id":354,"projected":{"entities":[{"text":"भारतीय सेना","type":"ORG"}]},"rule":"eligible"}
+{"id":401,"validation_id":355,"projected":{"entities":[{"text":"डकोटा जॉनसन","type":"PER"}]},"rule":"eligible"}
+{"id":402,"validation_id":356,"projected":{"entities":[{"text":"रक्षा मंत्रालय रक्षा मंत्री श्री राजनाथ सिंह ने","type":"PER"},{"text":"रक्षा विभाग के डैशबोर्ड का शुभारंभ किया रक्षा मंत्री","type":"PER"},{"text":"रक्षा विभाग (","type":"ORG"},{"text":"डीओडी ) के डैशबोर्ड का","type":"ORG"}]},"rule":"case marker at edge"}
+{"id":403,"validation_id":357,"projected":{"entities":[{"text":"पंजाब","type":"LOC"},{"text":"हरियाणा","type":"LOC"},{"text":"राजस्थान","type":"LOC"},{"text":"मध्य प्रदेश","type":"LOC"},{"text":"तेलंगाना","type":"LOC"},{"text":"आंध्र प्रदेश","type":"LOC"},{"text":"महाराष्ट्र","type":"LOC"},{"text":"गुजरात","type":"LOC"},{"text":"ओडिशा","type":"LOC"},{"text":"एमएसपी","type":"ORG"}]},"rule":"eligible"}
+{"id":404,"validation_id":358,"projected":{"entities":[{"text":"उन्होंने","type":"PER"},{"text":"जर्मन खुफिया एजेंसी","type":"ORG"},{"text":"बीएनडी","type":"ORG"}]},"rule":"eligible"}
+{"id":405,"validation_id":359,"projected":{"entities":[]},"rule":"eligible"}
+{"id":406,"validation_id":360,"projected":{"entities":[{"text":"लॉस एंजिलिस टाइम्स ने","type":"ORG"}]},"rule":"case marker at edge"}
+{"id":407,"validation_id":361,"projected":{"entities":[{"text":"माइक्रोसॉफ्ट इंस्टालर","type":"ORG"}]},"rule":"outside 3–48 words"}
+{"id":408,"validation_id":362,"projected":{"entities":[{"text":"आईएचजीएफ","type":"ORG"}]},"rule":"eligible"}
+{"id":409,"validation_id":363,"projected":{"entities":[{"text":"क्यूईएनएफ","type":"ORG"},{"text":"सुनील लांबा","type":"PER"},{"text":"पीवीएसएम","type":"ORG"},{"text":"एवीएसएम","type":"ORG"},{"text":"एडीसी","type":"ORG"},{"text":"नौसेना","type":"ORG"},{"text":"भारतीय नौसेना","type":"ORG"}]},"rule":"eligible"}
+{"id":410,"validation_id":364,"projected":{"entities":[{"text":"हिंदू","type":"LOC"}]},"rule":"eligible"}
+{"id":411,"validation_id":365,"projected":{"entities":[{"text":"भारत","type":"LOC"}]},"rule":"eligible"}
+{"id":412,"validation_id":366,"projected":{"entities":[{"text":"जयपाल रेड्डी","type":"PER"},{"text":"राज्यों","type":"LOC"}]},"rule":"eligible"}
+{"id":413,"validation_id":367,"projected":{"entities":[{"text":"वेस्टइंडीज","type":"LOC"}]},"rule":"eligible"}
+{"id":414,"validation_id":368,"projected":{"entities":[{"text":"शिक्षा अधिकारी","type":"PER"},{"text":"बीएसए","type":"ORG"},{"text":"गोरखनाथ पटेल","type":"PER"}]},"rule":"eligible"}
+{"id":415,"validation_id":369,"projected":{"entities":[{"text":"मोदी","type":"PER"},{"text":"सुप्रीम कोर्ट","type":"ORG"}]},"rule":"eligible"}
+{"id":416,"validation_id":370,"projected":{"entities":[{"text":"अमेरिका","type":"LOC"},{"text":"ब्रिटेन , संयुक्त अरब","type":"LOC"},{"text":"अमीरात और अन्य अंतरराष्ट्रीय बाजार में DVD पर रिलीज किया","type":"LOC"}]},"rule":"span over 8 words"}
+{"id":417,"validation_id":371,"projected":{"entities":[{"text":"इराक","type":"LOC"},{"text":"सऊदी अरब","type":"LOC"}]},"rule":"eligible"}
+{"id":418,"validation_id":372,"projected":{"entities":[{"text":". हरिहरन ने सेंट थॉमस कॉलेज","type":"ORG"},{"text":"त्रिशूर","type":"LOC"},{"text":"यूनिवर्सल आर्ट्स कॉलेज","type":"ORG"},{"text":"कोझीकोड","type":"LOC"}]},"rule":"eligible"}
+{"id":419,"validation_id":373,"projected":{"entities":[{"text":"सलमान खान","type":"PER"}]},"rule":"eligible"}
+{"id":420,"validation_id":374,"projected":{"entities":[{"text":"दिल्ली","type":"LOC"},{"text":"इंदिरागांधी एयरपोर्ट","type":"LOC"},{"text":"दौलतपुरा","type":"LOC"}]},"rule":"eligible"}
+{"id":421,"validation_id":375,"projected":{"entities":[{"text":"कांग्रेस","type":"ORG"},{"text":"गुलाम नबी आजाद","type":"PER"},{"text":"सोनिया गांधी","type":"PER"},{"text":"अहमद पटेल","type":"PER"}]},"rule":"eligible"}
+{"id":422,"validation_id":376,"projected":{"entities":[{"text":"नूर","type":"PER"},{"text":"कांग्रेस","type":"ORG"},{"text":"तृणमूल","type":"ORG"}]},"rule":"eligible"}
+{"id":423,"validation_id":377,"projected":{"entities":[{"text":"योग","type":"ORG"}]},"rule":"eligible"}
+{"id":424,"validation_id":378,"projected":{"entities":[]},"rule":"eligible"}
+{"id":425,"validation_id":379,"projected":{"entities":[]},"rule":"eligible"}
+{"id":426,"validation_id":380,"projected":{"entities":[{"text":"मदन लाल खुराना जी","type":"PER"}]},"rule":"eligible"}
+{"id":427,"validation_id":381,"projected":{"entities":[{"text":"समूचे भारत के लिए इलेक्ट्रॉनिक ट्रेड पोर्टल नेशनल एग्रीकल्चर मार्केट","type":"ORG"},{"text":"एनएएम","type":"ORG"},{"text":"केन्द्र सरकार","type":"ORG"}]},"rule":"span over 8 words"}
+{"id":428,"validation_id":382,"projected":{"entities":[{"text":"भारत","type":"LOC"}]},"rule":"eligible"}
+{"id":429,"validation_id":383,"projected":{"entities":[{"text":"कश्मीर","type":"LOC"},{"text":"व्हाट्सएप","type":"ORG"}]},"rule":"eligible"}
+{"id":430,"validation_id":384,"projected":{"entities":[{"text":"साओ पोलो","type":"LOC"},{"text":"ब्राजील","type":"LOC"}]},"rule":"eligible"}
+{"id":431,"validation_id":385,"projected":{"entities":[{"text":"कंगना रानौत","type":"PER"}]},"rule":"eligible"}

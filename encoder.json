@@ -1,0 +1,63 @@
+{
+  "model": "google/muril-base-cased",
+  "revision": "afd9f36c7923d54e97903922ff1b260d091d202f",
+  "seed": 42,
+  "gpu": "Tesla T4",
+  "parameters": 236971015,
+  "batch": 16,
+  "epochs": 8,
+  "lr": 5e-05,
+  "head_lr": 0.001,
+  "background_weight": 0.35,
+  "frozen_word_embeddings": true,
+  "precision": "fp16 AMP",
+  "torch": "2.14.1+cu130",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.323597226525493,
+      "validation_f1": 0.3594674556213018
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.43286857359778896,
+      "validation_f1": 0.7485852869846402
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2449263698602257,
+      "validation_f1": 0.7138263665594855
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1859089889522104,
+      "validation_f1": 0.7479131886477463
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1408969574778573,
+      "validation_f1": 0.6900958466453674
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.10942710508177918,
+      "validation_f1": 0.745
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.08661466298752435,
+      "validation_f1": 0.7398171238570241
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0709800923935409,
+      "validation_f1": 0.7584459459459459
+    }
+  ],
+  "best_epoch": 8,
+  "train_seconds": 226.23614611100004,
+  "peak_GiB": 2.245878219604492,
+  "test_seconds": 1.0790126189999683,
+  "tokens": 22352,
+  "rows": 867
+}

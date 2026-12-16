@@ -1,0 +1,16 @@
+{
+  "source": "Comparison.ipynb, initial Colab cell output transcribed before rerunning",
+  "epochs": 5,
+  "precision": "fp16 AMP",
+  "seed": 42,
+  "lr": 0.00003,
+  "history": [
+    {"epoch": 1, "train_loss": 1.700900740112417, "validation_f1": 0.0},
+    {"epoch": 2, "train_loss": 1.250036233990703, "validation_f1": 0.0},
+    {"epoch": 3, "train_loss": 0.8802963015968212, "validation_f1": 0.0},
+    {"epoch": 4, "train_loss": 0.6971382116399039, "validation_f1": 0.07787151200519143},
+    {"epoch": 5, "train_loss": 0.6208703841943258, "validation_f1": 0.20563195808775375}
+  ],
+  "failure": "First-subtoken count assertion during test prediction. A literal space split emits empty tokens for double spaces at source row 224. No pilot test score.",
+  "elapsed": "Exact duration unavailable because the exception preceded log export. The combined preparation and pilot cell displayed 6 minutes."
+}
