@@ -1,6 +1,6 @@
 # Hindi NER with noisy labels
 
-[Paired label study](findings.md) · [Offline error explorer](explorer.html) · [Assessment checklist](requirements-audit.md) · [CPU verification](verify.py)
+[Paired label study](findings.md) · [Offline error explorer](explorer.html) · [CPU verification](verify.py)
 
 [Résumé](https://drive.google.com/file/d/1fU28f7zepEVCX9Wpbc3uFT5XKp-XvY6a/view?usp=sharing) · [Colab notebook](HindiNER.ipynb) · [Training sample](https://huggingface.co/datasets/strell67/naamapadam-hi-json-4096) · [Audit](audit.json)
 
@@ -18,7 +18,11 @@ The label sets disagree on 156 of the 357 sentences. The content filters would f
 
 **Inspect an example.** Download [explorer.html](explorer.html), open it locally and jump to row 89. The projected name includes the Hindi case marker in रेल मंत्रालय ने. The human reference ends at मंत्रालय. Switch to the disagreement group to compare both annotations and model outputs.
 
-On the full 867-row test set, a separate source-copy check removes 50 false positives with no loss of true positives. The resulting F1 is 0.4537. This rule was developed after error inspection. [Guarded outputs](guarded.jsonl) are exploratory and the [official predictions](predictions.jsonl) remain unchanged.
+On the full 867-row test set, a separate source-copy check removes 50 false positives with no loss of true positives. The resulting F1 is 0.4537. This rule was developed after error inspection. The [copy check](guard.py) is exploratory and the [official predictions](predictions.jsonl) remain unchanged.
+
+## Recheck the results
+
+Run **python verify.py** in a fresh clone with NumPy installed. For the complete training-overlap check, run **python prepare.py** first. The scorer reads the raw outputs, including invalid responses. The optional diagnostic outputs and replay file can be regenerated with **python guard.py** and **python replay.py** respectively after data preparation. The replay log contains the digest of the independent run.
 
 ## Test results
 
@@ -82,7 +86,7 @@ Among [30 sampled error rows](review.md), eight had only extra mentions, seven h
 
 The free Colab Tesla T4 reported 14.56 GiB. Training and validation took 451.6 seconds for the main run and 123.3 for the smaller run. Peak allocated GPU memory was 7.61 and 7.61 GiB respectively. Whole-test inference took 525.0 seconds for base, 416.2 for small and 433.2 for main. Total measured experiment wall time on GPU was 32.88 minutes including model loading, excluding notebook setup, data preparation and offline scoring. See [runtime](runtime.json), [main log](main.train.json) and [small log](small.train.json).
 
-Colab warned of package conflicts with unused Gradio and Diffusers installations. The experiment used Transformers and PEFT in subprocesses. The first notebook did not stream their logs, so progress was checked through saved files. The downloadable notebook now quotes dependency constraints, streams output and reports the direct paired size comparison. These presentation changes leave the training and prediction code unchanged.
+Colab warned of package conflicts with unused Gradio and Diffusers installations. The experiment used Transformers and PEFT in subprocesses. 
 
 ## What the source contains
 
@@ -155,7 +159,7 @@ python score.py
 python diagnostics.py
 ~~~
 
-For a score-only check use the three raw JSONL files with test.jsonl and run `python score.py`. To regenerate main predictions from the published Hub adapter run `python experiment.py strell67/qwen-hindi-ner-json` and then `python score.py main` in a separate copy. That scoring command rewrites results.md. The original three-run comparison uses `python score.py base small main`. Small numeric differences across GPU kernels can change greedy outputs.
+For a score-only check use the three raw JSONL files with test.jsonl and run `python score.py`. To regenerate main predictions from the published Hub adapter run `python experiment.py strell67/qwen-hindi-ner-json` and then `python score.py main` in a separate copy. That command generates a local results.md file. The original three-run comparison uses `python score.py base small main`. Small numeric differences across GPU kernels can change greedy outputs.
 
 ## Follow-up experiments and verification
 
@@ -180,7 +184,7 @@ The revised encoder used FP16 mixed precision, frozen word embeddings, AdamW wit
 
 ### Published adapter replay
 
-[replay.py](replay.py) pins both the base model and [adapter revision](https://huggingface.co/strell67/qwen-hindi-ner-json/tree/d59faa643dfe69e34de4655db40a12a04d32ec8d). On a second T4 run, all 867 [replayed raw outputs](replay.raw.jsonl) matched the original file byte for byte, including invalid answers. [Test replay](replay.infer.json) took 456.55 seconds. Generating on a [separate validation sample](fresh.jsonl) took [140.00 seconds](fresh_model.infer.json). These are additional costs outside the 32.88-minute primary experiment. The initial failed comparison cell displayed about six minutes including data preparation. No exact pilot timer was saved.
+[replay.py](replay.py) pins both the base model and [adapter revision](https://huggingface.co/strell67/qwen-hindi-ner-json/tree/d59faa643dfe69e34de4655db40a12a04d32ec8d). On a second T4 run, all 867 replayed raw outputs matched the original file byte for byte, including invalid answers. [Test replay](replay.infer.json) took 456.55 seconds. Generating on a [separate validation sample](fresh.jsonl) took [140.00 seconds](fresh_model.infer.json). These are additional costs outside the 32.88-minute primary experiment. The initial failed comparison cell displayed about six minutes including data preparation. No exact pilot timer was saved.
 
 To regenerate the follow-up outputs, use the comparison notebook on a free T4 or run the commands below after data preparation in a clean copy. The original Qwen results must be present for joint scoring. Saved MuRIL responses support offline scoring. Recreating the encoder weights requires retraining.
 

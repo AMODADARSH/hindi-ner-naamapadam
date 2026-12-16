@@ -11,3 +11,10 @@ experiment.read=lambda _: read('fresh.jsonl')
 experiment.predict('fresh_model',hub)
 experiment.read=read
 experiment.predict('replay',hub)
+
+# Preserve an LF-normalized digest for portable verification.
+import hashlib, json
+log=Path('replay.infer.json')
+info=json.loads(log.read_bytes())
+info['raw_sha256_lf']=hashlib.sha256(Path('replay.raw.jsonl').read_text('utf8').encode()).hexdigest()
+log.write_text(json.dumps(info,indent=2),encoding='utf8')

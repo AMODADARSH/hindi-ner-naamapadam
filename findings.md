@@ -53,7 +53,7 @@ The primary test score uses unmodified model generations with the documented emp
 | LoRA 1,024 | 0.3339 | 0.3397 | 62 | 0 |
 | LoRA 4,096 | 0.4484 | 0.4537 | 50 | 0 |
 
-In the main run 39 predicted mentions were absent as literal substrings. The check also catches partial words and excess copies. Its paired F1 gain was +0.0053 [0.0038, 0.0069]. Recall stayed at 0.4992. Most false positives survive, since a model can copy a common noun correctly and still misclassify it as a name. Compare [guarded.jsonl](guarded.jsonl) with the unchanged [submission](predictions.jsonl). Full counts are in [guard.json](guard.json).
+In the main run 39 predicted mentions were absent as literal substrings. The check also catches partial words and excess copies. Its paired F1 gain was +0.0053 [0.0038, 0.0069]. Recall stayed at 0.4992. Most false positives survive, since a model can copy a common noun correctly and still misclassify it as a name. Compare the locally generated guarded.jsonl with the unchanged [submission](predictions.jsonl). Full counts are in [guard.json](guard.json).
 
 ### Does the copy check transfer?
 
@@ -61,9 +61,10 @@ On the first 256 unique, BIO-valid validation sentences outside the selection se
 
 ## Reproduce
 
-In the repository root, with dependencies installed, run the following. The first command needs the official archive or network access. The rest can run offline.
+In the repository root, with dependencies installed, run the following. The first two commands use the official archive and require network access unless cached. The remaining commands run offline.
 
 ~~~bash
+python prepare.py
 python paired.py
 python guard.py
 python explorer.py

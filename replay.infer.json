@@ -22,5 +22,6 @@
     "torch": "2.14.1+cu130"
   },
   "seconds": 456.5499850949998,
-  "rows": 867
+  "rows": 867,
+  "raw_sha256_lf": "3eca734a98333ed089e46e79292c300cbb5ca22b97e049218bbac1395ef30ff1"
 }

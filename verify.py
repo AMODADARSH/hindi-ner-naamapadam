@@ -7,7 +7,6 @@ from prepare import read,key,TYPES
 from score import evaluate,metrics,parse
 from paired import paired
 from guard import check
-import test_pipeline
 
 def get(p):
     return json.loads(Path(p).read_bytes())
@@ -45,9 +44,15 @@ def verify():
         assert get('encoder.json')['best_epoch']==max(get('encoder.json')['history'],key=lambda x:x['validation_f1'])['epoch']
         assert abs(metrics(evaluate(read('val.jsonl'),read('encoder.val.jsonl'))[0].sum(0))[-1,2]-
                    max(x['validation_f1'] for x in get('encoder.json')['history']))<1e-9
-    assert check(rows,read('main.raw.jsonl'))[0]==read('guarded.jsonl')
+    out,diag=check(rows,read('main.raw.jsonl'))
+    assert diag==get('guard.json')['main']
+    if Path('guarded.jsonl').exists():
+        assert out==read('guarded.jsonl')
     # Windows Git checkouts may replace LF with CRLF.
-    assert Path('replay.raw.jsonl').read_text('utf8')==Path('main.raw.jsonl').read_text('utf8')
+    sha=lambda path:hashlib.sha256(Path(path).read_text('utf8').encode()).hexdigest()
+    assert get('replay.infer.json')['raw_sha256_lf']==sha('main.raw.jsonl')
+    if Path('replay.raw.jsonl').exists():
+        assert sha('replay.raw.jsonl')==sha('main.raw.jsonl')
     assert check(read('fresh.jsonl'),read('fresh_model.raw.jsonl'))[1]==get('guard.json')['fresh_model']
     assert len(read('fresh.jsonl'))==256
     print('Hub replay matched all 867 original raw responses.')
@@ -57,7 +62,7 @@ def verify():
     assert len(reviews)==30 and all(e['extra'] or e['missing'] for e in reviews)
     assert len({x['id'] for x in read('pairs.jsonl')})==357
     print('Paired main minus baseline',paired(a['main'],a['base']))
-    print('Prediction SHA-256',hashlib.sha256(Path('predictions.jsonl').read_bytes()).hexdigest())
+    print('Prediction SHA-256',sha('predictions.jsonl'))
     print('Verified release files.')
 
 if __name__=='__main__':
